@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-readiness"
+version = "1.0.0"
+description = "Check how ready a website is for AI search and AI assistants: AI crawler rules, llms.txt, structured data and content without JavaScript."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Tanveer Jafri" }]
+keywords = ["seo", "ai", "llms.txt", "robots.txt", "geo", "structured-data"]
+classifiers = ["Programming Language :: Python :: 3", "Environment :: Console", "Topic :: Internet :: WWW/HTTP"]
+
+[project.urls]
+Homepage = "https://github.com/tanveerjafri/ai-readiness-cli"
+
+[project.scripts]
+ai-readiness = "ai_readiness.cli:main"
+
+[tool.setuptools]
+packages = ["ai_readiness"]
