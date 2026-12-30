@@ -2,6 +2,8 @@
 
 Check, from your terminal or CI, how ready a web page is for AI search and AI assistants like ChatGPT, Claude and Perplexity. One command gives a score out of 100 and the fixes that matter most.
 
+Example output, shortened:
+
 ```
 $ ai-readiness https://example.com
 
